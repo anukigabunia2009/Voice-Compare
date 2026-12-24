@@ -176,7 +176,7 @@ These are discussed in more detail in the paper. In short:
 Gabunia, A. (2026). *Voice Compare: A Tool for Comparing a Performer's Voice
 to a Target Voice.* The PDF is in the [`docs`](docs) folder.
 
-DOI: _to be added once the paper is archived._
+DOI: https://doi.org/10.5281/zenodo.25611739
 
 ## Author
 
