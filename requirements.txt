@@ -1,0 +1,5 @@
+numpy
+librosa
+praat-parselmouth
+scipy
+webrtcvad-wheels

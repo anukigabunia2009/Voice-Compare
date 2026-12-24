@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Voice Compare: A Tool for Comparing a Performer's Voice to a Target Voice"
+type: software
+authors:
+  - family-names: "Gabunia"
+    given-names: "Anuki"
+repository-code: "https://github.com/anukigabunia2009/Voice-Compare"
+version: "1.0.0"
+date-released: "2026-12-24"
+# doi: "10.xxxx/xxxxx"
